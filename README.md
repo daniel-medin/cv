@@ -33,7 +33,7 @@ The About page combines details Daniel supplied directly with the public descrip
 3. Add a project entry to `index.html` in alphabetical order by project name, with a working website or repository link, descriptive image alt text, a concise purpose, verified technologies, one `data-category` value (`professional`, `hobby`, or `audio`), and the matching visible category tag. Keep the list below in the same order.
 4. Check the page at desktop and mobile widths. Keep claims about Daniel's background limited to facts he has confirmed.
 
-The work filter has four stops: All work, Professional, Hobby, and Audio. All work shows the selected project cards and a collapsed audio register. Audio opens the full register. Without JavaScript, the project cards and expanded register are visible. Each featured project card has one category.
+The work filter opens on Audio by default and shows the full register. The filter order is Audio, All work, Professional, and Hobby. All work shows the selected project cards and a collapsed audio register. Without JavaScript, the project cards and expanded register are visible. Each featured project card has one category.
 
 Each stop has a shareable link: `#work`, `#professional`, `#hobby`, or `#audio`. Opening one selects the matching filter; changing the filter updates the URL. Links to audio years such as `#audio-2024` also select Audio. Other section links such as `#contact` keep their normal behavior.
 

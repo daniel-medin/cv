@@ -5,11 +5,11 @@ const projects = [...document.querySelectorAll('.work .project')];
 const audioRegister = document.querySelector('#audio-register');
 const audioEntryCount = audioRegister?.querySelectorAll('.audio-project-list li').length ?? 0;
 const status = document.querySelector('#filter-status');
-const categoryHashes = ['work', 'professional', 'hobby', 'audio'];
+const categoryHashes = ['audio', 'work', 'professional', 'hobby'];
 
 function categoryFromHash() {
   const hash = window.location.hash.slice(1);
-  if (hash.startsWith('audio-') && document.getElementById(hash)) return 3;
+  if (!hash || (hash.startsWith('audio-') && document.getElementById(hash))) return 0;
   return categoryHashes.indexOf(hash);
 }
 
