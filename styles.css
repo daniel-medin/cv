@@ -89,6 +89,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .project + .project { border-top: 1px solid var(--line); padding-top: 80px; }
 .project + .project--first-visible { border-top: 0; padding-top: 0; }
 .project h3 { margin: 0 0 23px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(45px, 5vw, 69px); font-weight: 400; letter-spacing: -.055em; line-height: 1; }
+#turntablestreamer .project-copy { container-type: inline-size; }
+#turntablestreamer h3 { font-size: min(12.5cqi, 60px); overflow-wrap: anywhere; }
 .project p { margin: 0; }
 .project-summary { max-width: 440px; font-size: 22px; line-height: 1.35; letter-spacing: -.025em; }
 .project-detail { max-width: 440px; padding-top: 24px; color: var(--muted); font-size: 15px; }
@@ -101,6 +103,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .app-store-link img { display: block; width: auto; height: 40px; }
 .project-image { display: block; overflow: hidden; border: 1px solid #d5d9d7; background: #e8eceb; aspect-ratio: 16 / 10; }
 .project-image img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .3s ease; }
+.project-image.project-image--tv { aspect-ratio: 16 / 9; background: #151513; }
 .project-image--portrait { display: flex; align-items: center; justify-content: center; aspect-ratio: 1.15; background: #e7eee9; }
 .project-image--portrait img { width: auto; height: calc(100% - 34px); max-width: calc(100% - 34px); object-fit: contain; }
 .project-image--art { display: flex; align-items: center; justify-content: center; background: #eff0ec; }
